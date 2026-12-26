@@ -218,8 +218,8 @@ git pull
 👋🏼
 
 ## Map Locations
-<details open>
-### 📍 Where I work
+<details>
+### 📍 Where?
 
 ```geojson
 {
@@ -228,7 +228,7 @@ git pull
     {
       "type": "Feature",
       "properties": {
-        "name": "Apple South Asia AMK 2",
+        "name": "Random Example Apple South Asia AMK 2",
         "address": "12 Ang Mo Kio Street 64, Singapore 569088"
       },
       "geometry": {
@@ -240,7 +240,7 @@ git pull
 }
 ```
 
-### 🌏 My Global Collaborations
+### 🌏 Global Collaborations
 
 ```geojson
 {
@@ -249,10 +249,10 @@ git pull
     {
       "type": "Feature",
       "properties": {
-        "name": "Singapore — AMK 2 (My base)",
-        "team": "CS APAC",
+        "name": "Singapore",
+        "team": "SG",
         "emoji": "🇸🇬",
-        "role": "Singapore Office",
+        "role": "SG AMK",
         "address": "12 Ang Mo Kio Street 64, Singapore 569088"
       },
       "geometry": {
@@ -264,9 +264,9 @@ git pull
       "type": "Feature",
       "properties": {
         "name": "Austin",
-        "team": "CS Austin",
+        "team": "USE",
         "emoji": "🇺🇸",
-        "role": "US Austin Office",
+        "role": "US Austin",
         "address": "12545 Riata Vista Circle, Austin, TX 78727"
       },
       "geometry": {
@@ -278,9 +278,9 @@ git pull
       "type": "Feature",
       "properties": {
         "name": "Cupertino",
-        "team": "CS Cupertino",
+        "team": "USW",
         "emoji": "🇺🇸",
-        "role": "US Cupertino Office",
+        "role": "US Cupertino",
         "address": "1 Apple Park Way, Cupertino, CA 95014"
       },
       "geometry": {
@@ -292,9 +292,9 @@ git pull
       "type": "Feature",
       "properties": {
         "name": "Shanghai",
-        "team": "CS China",
+        "team": "CN",
         "emoji": "🇨🇳",
-        "role": "China Shanghai Office",
+        "role": "CN Shanghai",
         "address": "300 East Nanjing Road, Shanghai, China"
       },
       "geometry": {
