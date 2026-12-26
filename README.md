@@ -78,7 +78,7 @@ Involement in many aspects of my life, will look back to github once in awhile.
 
 <!-- SHORTCUT LINKS -->
 ### Shortcut Links
-<!-- PERSONAL INFORMATION -->pp x
+<!-- PERSONAL INFORMATION -->
 <p align="center">
   <a href="https://linkedin.com/sg/cliffching">
     <img alt="My Linkedin" src="https://img.shields.io/badge/-MyLinkedIn-black.svg?style=plastic&logo=linkedin&colorB=555">
